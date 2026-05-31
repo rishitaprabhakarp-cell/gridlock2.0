@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# ML training artifacts
+catboost_info/
+*.tsv
+*.cbm
+*.json.bak
+
+# Generated outputs (reproducible via scripts)
+outputs/submissions/*.csv
+outputs/probes/*.csv
+!outputs/submissions/.gitkeep
+!outputs/probes/.gitkeep
+
+# Logs and temp
+*.log
+.tmp/
+.cache/
+
+# Environment secrets
+.env
+.env.*
+*.pem
+
+# OS
+Thumbs.db
