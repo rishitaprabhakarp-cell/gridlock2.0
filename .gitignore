@@ -39,6 +39,9 @@ outputs/probes/*.csv
 !outputs/submissions/.gitkeep
 !outputs/probes/.gitkeep
 
+# Portfolio submission artifact (committed for reviewers)
+!submissions/submission_ensemble_91.38.csv
+
 # Logs and temp
 *.log
 .tmp/

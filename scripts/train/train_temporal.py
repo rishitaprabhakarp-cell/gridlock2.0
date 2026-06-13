@@ -256,7 +256,7 @@ def train_and_submit(train: pd.DataFrame, test: pd.DataFrame, blend_weights: tup
         ("submission_full.csv", xg_test),
         ("submission_ensemble.csv", ensemble),
     ]:
-        out = PROBES_DIR / name
+        out = SUBMISSIONS_DIR / name
         pd.DataFrame({"Index": test["Index"], "demand": pred}).to_csv(out, index=False)
         print(f"  ✓ {name}  mean={pred.mean():.4f}")
 
